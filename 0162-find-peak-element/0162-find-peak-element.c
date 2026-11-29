@@ -13,5 +13,5 @@ int findPeakElement(int* nums, int numsSize) {
         }
     }
 
-    return right;
+    return left;
 }
