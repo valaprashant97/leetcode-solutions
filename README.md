@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/valaprashant97/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/valaprashant97/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/valaprashant97/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/valaprashant97/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/valaprashant97/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/valaprashant97/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/valaprashant97/leetcode-solutions/tree/master/0415-add-strings) |
@@ -361,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/valaprashant97/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/valaprashant97/leetcode-solutions/tree/master/0046-permutations) |
 | [0089-gray-code](https://github.com/valaprashant97/leetcode-solutions/tree/master/0089-gray-code) |
+| [0257-binary-tree-paths](https://github.com/valaprashant97/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 ## Manacher
 |  |
 | ------- |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/valaprashant97/leetcode-solutions/tree/master/0100-same-tree) |
+| [0257-binary-tree-paths](https://github.com/valaprashant97/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [1254-number-of-closed-islands](https://github.com/valaprashant97/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/valaprashant97/leetcode-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/valaprashant97/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/valaprashant97/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/valaprashant97/leetcode-solutions/tree/master/0100-same-tree) |
+| [0257-binary-tree-paths](https://github.com/valaprashant97/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/valaprashant97/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Graph Theory
 |  |
@@ -433,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/valaprashant97/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/valaprashant97/leetcode-solutions/tree/master/0100-same-tree) |
+| [0257-binary-tree-paths](https://github.com/valaprashant97/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 ## Trie
 |  |
 | ------- |
