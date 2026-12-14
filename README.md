@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0233-number-of-digit-one](https://github.com/valaprashant97/leetcode-solutions/tree/master/0233-number-of-digit-one) |
 | [0268-missing-number](https://github.com/valaprashant97/leetcode-solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/valaprashant97/leetcode-solutions/tree/master/0326-power-of-three) |
+| [0343-integer-break](https://github.com/valaprashant97/leetcode-solutions/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/valaprashant97/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/valaprashant97/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/valaprashant97/leetcode-solutions/tree/master/0412-fizz-buzz) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/valaprashant97/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0120-triangle](https://github.com/valaprashant97/leetcode-solutions/tree/master/0120-triangle) |
 | [0233-number-of-digit-one](https://github.com/valaprashant97/leetcode-solutions/tree/master/0233-number-of-digit-one) |
+| [0343-integer-break](https://github.com/valaprashant97/leetcode-solutions/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/valaprashant97/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [3665-twisted-mirror-path-count](https://github.com/valaprashant97/leetcode-solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/valaprashant97/leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
